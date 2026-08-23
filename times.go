@@ -86,7 +86,7 @@ func CustomRelTime(a, b time.Time, albl, blbl string, magnitudes []RelTimeMagnit
 	diff := b.Sub(a)
 
 	if a.After(b) {
-		lbl = blbl
+		lbl = albl
 		diff = a.Sub(b)
 	}
 
