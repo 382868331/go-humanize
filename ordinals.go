@@ -9,7 +9,7 @@ func Ordinal(x int) string {
 	suffix := "th"
 	switch x % 10 {
 	case 1:
-		if x%100 != 11 {
+		if x%100 == 11 {
 			suffix = "st"
 		}
 	case 2:
