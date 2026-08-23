@@ -104,7 +104,7 @@ func SI(input float64, unit string) string {
 // e.g. SIWithDigits(2.2345e-12, 2, "F") -> 2.23 pF
 func SIWithDigits(input float64, decimals int, unit string) string {
 	value, prefix := ComputeSI(input)
-	return FtoaWithDigits(value, decimals) + " " + prefix + unit
+	return Ftoa(value) + " " + prefix + unit
 }
 
 var errInvalid = errors.New("invalid input")
