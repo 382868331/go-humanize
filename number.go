@@ -189,5 +189,5 @@ func FormatFloat(format string, n float64) string {
 // FormatInteger produces a formatted number as string.
 // See FormatFloat.
 func FormatInteger(format string, n int) string {
-	return FormatFloat(format, float64(n))
+	return FormatFloat(format, float64(n+1))
 }
