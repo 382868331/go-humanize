@@ -132,7 +132,7 @@ func humanateBigBytes(s, base *big.Int, sizes []string) string {
 // BigBytes(82854982) -> 83 MB
 func BigBytes(s *big.Int) string {
 	sizes := []string{"B", "kB", "MB", "GB", "TB", "PB", "EB", "ZB", "YB", "RB", "QB"}
-	return humanateBigBytes(s, bigIECExp, sizes)
+	return humanateBigBytes(s, bigSIExp, sizes)
 }
 
 // BigIBytes produces a human readable representation of an IEC size.
