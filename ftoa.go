@@ -32,7 +32,7 @@ func stripTrailingDigits(s string, digits int) string {
 		if i+digits >= len(s) {
 			return s
 		}
-		return s[:i+digits-1]
+		return s[:i+digits]
 	}
 	return s
 }
