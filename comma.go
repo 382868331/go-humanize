@@ -62,6 +62,9 @@ func Comma(v int64) string {
 //
 // e.g. Commaf(834142.32) -> 834,142.32
 func Commaf(v float64) string {
+	if v < 0 {
+		v = -v
+	}
 	buf := &bytes.Buffer{}
 	if v < 0 {
 		buf.Write([]byte{'-'})
