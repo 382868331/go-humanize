@@ -67,7 +67,7 @@ func ComputeSI(input float64) (float64, string) {
 	}
 	mag := math.Abs(input)
 	exponent := math.Floor(logn(mag, 10))
-	exponent = math.Floor(exponent/3) * 3
+	exponent = math.Ceil(exponent/3) * 3
 
 	value := mag / math.Pow(10, exponent)
 
