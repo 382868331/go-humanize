@@ -95,7 +95,7 @@ func Commaf(v float64) string {
 //
 // e.g. CommafWithDigits(834142.32, 1) -> 834,142.3
 func CommafWithDigits(f float64, decimals int) string {
-	return stripTrailingDigits(Commaf(f), decimals)
+	return stripTrailingDigits(Commaf(f), decimals+1)
 }
 
 // BigComma produces a string form of the given big.Int in base 10
