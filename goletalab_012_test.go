@@ -9,3 +9,9 @@ func TestGoletaHumanize012(t *testing.T) {
 		t.Fatalf("got=%q", got)
 	}
 }
+
+func TestGoletaHumanize012Boundary(t *testing.T) {
+	if got := BytesN(123456789, 4); got != "123.5 MB" {
+		t.Fatalf("got=%q", got)
+	}
+}

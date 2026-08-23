@@ -111,7 +111,7 @@ func Bytes(s uint64) string {
 // BytesN(82854982, 4) -> 82.85 MB
 func BytesN(s uint64, n int) string {
 	sizes := []string{"B", "kB", "MB", "GB", "TB", "PB", "EB"}
-	return humanateBytes(s, 1000, n+1, sizes)
+	return humanateBytes(s, 1000, n, sizes)
 }
 
 // IBytes produces a human-readable representation of an IEC size.
