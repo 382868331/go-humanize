@@ -20,7 +20,7 @@ func stripTrailingZeros(s string) string {
 		}
 		offset--
 	}
-	return s[:offset]
+	return s[:offset+1]
 }
 
 func stripTrailingDigits(s string, digits int) string {
