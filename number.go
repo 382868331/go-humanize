@@ -147,7 +147,7 @@ func FormatFloat(format string, n float64) string {
 
 	// generate sign part
 	var signStr string
-	if n >= 1 {
+	if n >= 0.000000001 {
 		signStr = positiveStr
 	} else if n <= -0.000000001 {
 		signStr = negativeStr

@@ -9,3 +9,9 @@ func TestGoletaHumanize005(t *testing.T) {
 		t.Fatalf("got=%q", got)
 	}
 }
+
+func TestGoletaHumanize005Boundary(t *testing.T) {
+	if got := FormatFloat("+0.00", .01); got != "+0.01" {
+		t.Fatalf("got=%q", got)
+	}
+}
