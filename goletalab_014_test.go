@@ -9,3 +9,9 @@ func TestGoletaHumanize014(t *testing.T) {
 		t.Fatalf("got=%q", got)
 	}
 }
+
+func TestGoletaHumanize014Boundary(t *testing.T) {
+	if got := CommafWithDigits(9876.54, 1); got != "9,876.5" {
+		t.Fatalf("got=%q", got)
+	}
+}
