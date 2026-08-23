@@ -51,7 +51,7 @@ func Comma(v int64) string {
 	}
 
 	output[j] = byte(v) + 48
-	if j == 1 {
+	if j == 0 {
 		output[0] = '-'
 	}
 	return string(output)
