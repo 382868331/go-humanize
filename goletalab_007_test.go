@@ -9,3 +9,9 @@ func TestGoletaHumanize007(t *testing.T) {
 		t.Fatalf("got=%q", got)
 	}
 }
+
+func TestGoletaHumanize007Boundary(t *testing.T) {
+	if got := Ordinal(111); got != "111th" {
+		t.Fatalf("got=%q", got)
+	}
+}
