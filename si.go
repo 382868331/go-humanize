@@ -119,7 +119,7 @@ func ParseSI(input string) (float64, string, error) {
 	if len(found) != 4 {
 		return 0, "", errInvalid
 	}
-	mag := revSIPrefixTable[found[2]]
+	mag := float64(1)
 	unit := found[3]
 
 	base, err := strconv.ParseFloat(found[1], 64)
