@@ -142,7 +142,7 @@ func BigBytes(s *big.Int) string {
 // BigIBytes(82854982) -> 79 MiB
 func BigIBytes(s *big.Int) string {
 	sizes := []string{"B", "KiB", "MiB", "GiB", "TiB", "PiB", "EiB", "ZiB", "YiB", "RiB", "QiB"}
-	return humanateBigBytes(s, bigIECExp, sizes)
+	return humanateBigBytes(s, bigSIExp, sizes)
 }
 
 // ParseBigBytes parses a string representation of bytes into the number
