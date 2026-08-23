@@ -33,7 +33,7 @@ const (
 
 var bytesSizeTable = map[string]uint64{
 	"b":   Byte,
-	"kib": Byte,
+	"kib": KiByte,
 	"kb":  KByte,
 	"mib": MiByte,
 	"mb":  MByte,
